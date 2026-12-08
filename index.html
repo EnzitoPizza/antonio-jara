@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Antonio Jara y Asociados | Inmobiliaria y loteos en Bella Vista, Corrientes</title>
+    <meta name="description" content="Casas, terrenos, loteos y desarrollos en Bella Vista, Corrientes. Antonio Jara y Asociados, socio comercial de la Cámara Inmobiliaria Argentina.">
+    <link rel="canonical" href="/">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,700;1,800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+</head>
+<body class="has-hero">
+
+    <header id="header" class="on-dark">
+        <a href="/" class="logo">
+            <!-- No hay logo en los assets del proyecto: se usa un lockup tipográfico -->
+            <span class="logo-text">ANTONIO JARA <span>&amp; ASOCIADOS</span></span>
+        </a>
+
+        <nav id="nav">
+            <a href="#inicio">Inicio</a>
+            <a href="/propiedades/">Propiedades</a>
+            <a href="/servicios/">Servicios</a>
+            <a href="#respaldo">Respaldo</a>
+            <a href="#contacto">Contacto</a>
+            <a href="https://wa.me/AJ_WHATSAPP_NUMBER?text=Hola%2C%20vi%20la%20web%20de%20Antonio%20Jara%20y%20Asociados%20y%20me%20gustar%C3%ADa%20recibir%20m%C3%A1s%20informaci%C3%B3n." class="nav-cta" target="_blank" rel="noopener" data-wa-pending="true"><i class="fa-brands fa-whatsapp"></i> Hablar por WhatsApp</a>
+        </nav>
+
+        <button id="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section id="inicio" class="hero">
+            <div class="hero-bg" data-src="/assets/hero/hero-home.svg"></div>
+            <div class="container hero-content">
+                <h1>Tu próximo lugar en <span class="accent-script">Bella Vista</span>, con respaldo profesional.</h1>
+                <p class="hero-sub">Casas, terrenos, loteos y desarrollos en Corrientes, con asesoramiento técnico y trato personal.</p>
+
+                <form id="hero-search" class="search-box">
+                    <div class="search-ops">
+                        <button type="button" data-operacion="venta" class="active">Comprar</button>
+                        <button type="button" data-operacion="alquiler">Alquilar</button>
+                    </div>
+                    <div class="search-field">
+                        <label for="search-tipo">Tipo</label>
+                        <select id="search-tipo">
+                            <option value="todos">Cualquier tipo</option>
+                            <option value="casa">Casa</option>
+                            <option value="departamento">Departamento</option>
+                            <option value="terreno">Terreno / Lote</option>
+                            <option value="local">Local comercial</option>
+                            <option value="galpon">Galpón</option>
+                        </select>
+                    </div>
+                    <div class="search-field">
+                        <label for="search-zona">Zona</label>
+                        <select id="search-zona">
+                            <option value="todas">Cualquier zona</option>
+                        </select>
+                    </div>
+                    <div class="search-field">
+                        <label for="search-moneda">Moneda</label>
+                        <select id="search-moneda">
+                            <option value="todas">Todas</option>
+                            <option value="USD">USD</option>
+                            <option value="ARS">ARS</option>
+                        </select>
+                    </div>
+                    <div class="search-field">
+                        <label for="search-precio">Precio</label>
+                        <select id="search-precio" disabled>
+                            <option value="any">Cualquier precio</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="search-submit"><i class="fa-solid fa-magnifying-glass"></i> Buscar propiedades</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Destacadas -->
+        <section id="destacadas" class="properties">
+            <div class="section-head">
+                <p class="eyebrow">Catálogo</p>
+                <h2 class="section-title">Propiedades destacadas en Bella Vista</h2>
+                <p class="section-sub">Lotes, casas y locales seleccionados, con información clara para decidir.</p>
+            </div>
+
+            <div class="grid" id="properties-grid" data-mode="preview" data-limit="4" aria-live="polite"></div>
+
+            <div style="text-align:center; margin-top:2.4rem;">
+                <a href="/propiedades/" class="btn-violet">Ver todas las propiedades <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </section>
+
+        <!-- Emocional -->
+        <section class="emotional">
+            <p class="eyebrow">Nuestro enfoque</p>
+            <h2>Cada compra empieza con información clara y termina en un proyecto concreto.</h2>
+            <p>Planificamos y comercializamos loteos y desarrollos con un enfoque técnico, para que invertir o mudarte en Corrientes sea una decisión segura.</p>
+        </section>
+
+        <!-- Formación y respaldo -->
+        <section class="credentials" id="respaldo">
+            <div class="credentials-inner">
+                <div class="credentials-photo">
+                    <img src="/assets/team/antonio-jara.jpg" alt="Antonio Jara, de Antonio Jara y Asociados" loading="lazy">
+                </div>
+                <div>
+                    <p class="eyebrow">Quién está del otro lado</p>
+                    <h2>Formación y <span>respaldo profesional</span></h2>
+                    <p class="lead"><strong>Antonio Jara</strong> cuenta con formación formal y vinculación institucional avalada por la Cámara Inmobiliaria Argentina (CIA). Su formación sustenta el enfoque técnico aplicado a la planificación y gestión de los loteos y desarrollos inmobiliarios que comercializa en Corrientes.</p>
+                    <div class="cred-list">
+                        <div class="cred-item">
+                            <i class="fa-solid fa-certificate"></i>
+                            <div><strong>Socio Comercial CIA</strong><span>Cámara Inmobiliaria Argentina · Registro SC N.º 5001.</span></div>
+                        </div>
+                        <div class="cred-item">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                            <div><strong>Formación en el ICI</strong><span>Instituto de Formación Inmobiliaria de la Cámara Inmobiliaria Argentina.</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA final / Contacto -->
+        <section id="contacto" class="final-cta">
+            <h2>¿Tenés un lote o una propiedad para vender?</h2>
+            <p>Te asesoramos con valores de mercado y una gestión profesional de principio a fin.</p>
+            <a href="https://wa.me/AJ_WHATSAPP_NUMBER?text=Hola%2C%20quiero%20vender%20mi%20propiedad%20y%20me%20gustar%C3%ADa%20recibir%20asesoramiento."
+               class="btn-orange" target="_blank" rel="noopener" data-wa-pending="true">
+                <i class="fa-brands fa-whatsapp"></i> Quiero vender mi propiedad
+            </a>
+        </section>
+
+        <!-- Ubicación y redes -->
+        <section class="location-section">
+            <div class="location-info">
+                <p class="eyebrow">Encontranos</p>
+                <h2 class="section-title">Bella Vista, Corrientes</h2>
+                <p>Atendemos de forma personalizada en Bella Vista y toda la zona, con foco en loteos, terrenos y desarrollos.</p>
+                <div class="contact-item"><i class="fa-solid fa-location-dot"></i> <span>Bella Vista, Corrientes</span></div>
+            </div>
+            <div class="map-container">
+                <iframe
+                    src="https://www.google.com/maps?q=Bella Vista,+Corrientes,+Argentina&z=14&output=embed"
+                    width="100%" height="360" style="border:0"
+                    allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                    title="Ubicación de Antonio Jara y Asociados en Bella Vista, Corrientes">
+                </iframe>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <div>
+                <p class="footer-brand">ANTONIO JARA <span>&amp; ASOCIADOS</span></p>
+                <p class="footer-loc">Bella Vista, Corrientes</p>
+                <div class="social-links footer-social">
+                    <a href="https://instagram.com/" target="_blank" rel="noopener" title="Instagram" data-instagram-link="true"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://wa.me/AJ_WHATSAPP_NUMBER" target="_blank" rel="noopener" title="WhatsApp" data-wa-pending="true"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <nav class="footer-links">
+                <a href="/">Inicio</a>
+                <a href="/propiedades/">Propiedades</a>
+                <a href="/servicios/">Servicios</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+            <p class="footer-note">Antonio Jara y Asociados · Bella Vista, Corrientes · 2026</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/AJ_WHATSAPP_NUMBER?text=Hola%2C%20vi%20la%20web%20de%20Antonio%20Jara%20y%20Asociados%20y%20me%20gustar%C3%ADa%20recibir%20m%C3%A1s%20informaci%C3%B3n."
+       class="float-wa" target="_blank" rel="noopener" title="Chatear por WhatsApp" data-wa-pending="true">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <button id="back-to-top" aria-label="Volver arriba"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <script src="/assets/js/script.js"></script>
+    <script src="/assets/js/catalog.js"></script>
+</body>
+</html>

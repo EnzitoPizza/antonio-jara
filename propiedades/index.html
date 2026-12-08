@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Propiedades en venta y alquiler | Antonio Jara y Asociados</title>
+    <meta name="description" content="Catálogo de propiedades en Bella Vista y alrededores. Filtrá casas, departamentos, terrenos, locales y galpones en venta o alquiler.">
+    <link rel="canonical" href="/propiedades/">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,700;1,800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+</head>
+<body>
+
+    <header id="header" class="solid">
+        <a href="/" class="logo">
+            <span class="logo-text">ANTONIO JARA <span>&amp; ASOCIADOS</span></span>
+        </a>
+        <nav id="nav">
+            <a href="/">Inicio</a>
+            <a href="/propiedades/" class="active">Propiedades</a>
+            <a href="/servicios/">Servicios</a>
+            <a href="/#contacto">Contacto</a>
+            <a href="https://wa.me/AJ_WHATSAPP_NUMBER?text=Hola%2C%20vi%20la%20web%20de%20Antonio%20Jara%20y%20Asociados%20y%20me%20gustar%C3%ADa%20recibir%20m%C3%A1s%20informaci%C3%B3n." class="nav-cta" target="_blank" rel="noopener" data-wa-pending="true"><i class="fa-brands fa-whatsapp"></i> Hablar por WhatsApp</a>
+        </nav>
+        <button id="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <main>
+        <div class="page-header">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+                <a href="/">Inicio</a> <i class="fa-solid fa-chevron-right"></i> <span>Propiedades</span>
+            </nav>
+        </div>
+
+        <section class="properties">
+            <div class="section-head">
+                <p class="eyebrow">Catálogo completo</p>
+                <h1 class="section-title">Propiedades en Bella Vista y alrededores</h1>
+                <p class="section-sub">Filtrá por operación, tipo, zona o precio, o buscá directamente por palabra clave.</p>
+            </div>
+
+            <div class="filters" role="group" aria-label="Filtrar propiedades">
+                <div class="filter-tabs" id="filter-operacion">
+                    <button class="filter-tab" data-operacion="todas">Todas</button>
+                    <button class="filter-tab" data-operacion="venta">Venta</button>
+                    <button class="filter-tab" data-operacion="alquiler">Alquiler</button>
+                </div>
+                <select id="filter-tipo" aria-label="Tipo de propiedad">
+                    <option value="todos">Tipo: todos</option>
+                    <option value="casa">Casa</option>
+                    <option value="departamento">Departamento</option>
+                    <option value="terreno">Terreno</option>
+                    <option value="local">Local comercial</option>
+                    <option value="galpon">Galpón</option>
+                </select>
+                <select id="filter-zona" aria-label="Zona">
+                    <option value="todas">Zona: todas</option>
+                </select>
+                <select id="filter-moneda" aria-label="Moneda">
+                    <option value="todas">Moneda: todas</option>
+                    <option value="USD">USD</option>
+                    <option value="ARS">ARS</option>
+                </select>
+                <select id="filter-precio" aria-label="Rango de precio" disabled>
+                    <option value="any">Precio: cualquiera</option>
+                </select>
+                <input type="search" id="filter-search" placeholder="Buscar por palabra clave (ej. balcón, ruta 11, ALT-02)…" aria-label="Buscar por palabra clave">
+            </div>
+
+            <div class="grid" id="properties-grid" data-mode="full" aria-live="polite"></div>
+
+            <p class="no-results" id="no-results" hidden>No hay propiedades que coincidan con esa búsqueda. Probá con otros filtros, o escribinos y te avisamos apenas entre algo nuevo.</p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <div>
+                <p class="footer-brand">ANTONIO JARA <span>&amp; ASOCIADOS</span></p>
+                <p class="footer-loc">Bella Vista, Corrientes</p>
+                <div class="social-links footer-social">
+                    <a href="https://instagram.com/" target="_blank" rel="noopener" title="Instagram" data-instagram-link="true"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://wa.me/AJ_WHATSAPP_NUMBER" target="_blank" rel="noopener" title="WhatsApp" data-wa-pending="true"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <nav class="footer-links">
+                <a href="/">Inicio</a>
+                <a href="/propiedades/">Propiedades</a>
+                <a href="/servicios/">Servicios</a>
+                <a href="/#contacto">Contacto</a>
+            </nav>
+            <p class="footer-note">Antonio Jara y Asociados · Bella Vista, Corrientes · 2026</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/AJ_WHATSAPP_NUMBER?text=Hola%2C%20estoy%20mirando%20el%20cat%C3%A1logo%20de%20propiedades%20y%20quisiera%20m%C3%A1s%20informaci%C3%B3n."
+       class="float-wa" target="_blank" rel="noopener" title="Chatear por WhatsApp" data-wa-pending="true">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+    <button id="back-to-top" aria-label="Volver arriba"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <script src="/assets/js/script.js"></script>
+    <script src="/assets/js/catalog.js"></script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{TITLE}} — {{ZONA}} | Antonio Jara y Asociados</title>
+    <meta name="description" content="{{META_DESCRIPTION}}">
+    <link rel="canonical" href="/propiedades/{{SLUG}}/">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,700;1,800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+</head>
+<body>
+
+    <header id="header" class="solid">
+        <a href="/" class="logo">
+            <span class="logo-text">ANTONIO JARA <span>&amp; ASOCIADOS</span></span>
+        </a>
+        <nav id="nav">
+            <a href="/">Inicio</a>
+            <a href="/propiedades/">Propiedades</a>
+            <a href="/servicios/">Servicios</a>
+            <a href="/#contacto">Contacto</a>
+            <a href="https://wa.me/AJ_WHATSAPP_NUMBER?text=Hola%2C%20vi%20la%20web%20de%20Antonio%20Jara%20y%20Asociados%20y%20me%20gustar%C3%ADa%20recibir%20m%C3%A1s%20informaci%C3%B3n." class="nav-cta" target="_blank" rel="noopener" data-wa-pending="true"><i class="fa-brands fa-whatsapp"></i> Hablar por WhatsApp</a>
+        </nav>
+        <button id="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <main>
+        <div class="page-header">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+                <a href="/">Inicio</a> <i class="fa-solid fa-chevron-right"></i>
+                <a href="/propiedades/">Propiedades</a> <i class="fa-solid fa-chevron-right"></i>
+                <span>{{TITLE}}</span>
+            </nav>
+        </div>
+
+        <article class="property-detail">
+            <div class="gallery">
+                <div class="gallery-main">
+                    <span class="badge {{OPERACION_CLASS}}">{{OPERACION_LABEL}}</span>
+                    {{GALLERY_MAIN_SLIDES}}
+                    <button class="gallery-nav prev" aria-label="Foto anterior"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button class="gallery-nav next" aria-label="Foto siguiente"><i class="fa-solid fa-chevron-right"></i></button>
+                    <span class="gallery-count"></span>
+                </div>
+                <div class="gallery-thumbs">
+                    {{GALLERY_THUMBS}}
+                </div>
+            </div>
+
+            <div class="property-info">
+                <p class="card-tipo">{{TIPO_LABEL}} · Ref. {{ID}}</p>
+                <div class="card-price">{{PRICE}}</div>
+                <h1>{{TITLE}}</h1>
+                <p class="location"><i class="fa-solid fa-location-dot"></i> {{ZONA}}</p>
+
+                <div class="stat-grid">
+                    {{STATS}}
+                </div>
+
+                <h2>Descripción</h2>
+                <p class="full-desc">{{FULL_DESC}}</p>
+
+                <h2>Características</h2>
+                <ul class="extras-list">
+                    {{EXTRAS}}
+                </ul>
+
+                <div style="margin-top:2rem;">
+                    <a href="{{WHATSAPP_LINK}}" class="btn-orange" target="_blank" rel="noopener" {{WA_PENDING_ATTR}}>
+                        <i class="fa-brands fa-whatsapp"></i> Consultar por esta propiedad
+                    </a>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <div>
+                <p class="footer-brand">ANTONIO JARA <span>&amp; ASOCIADOS</span></p>
+                <p class="footer-loc">Bella Vista, Corrientes</p>
+                <div class="social-links footer-social">
+                    <a href="https://instagram.com/" target="_blank" rel="noopener" title="Instagram" data-instagram-link="true"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://wa.me/AJ_WHATSAPP_NUMBER" target="_blank" rel="noopener" title="WhatsApp" data-wa-pending="true"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <nav class="footer-links">
+                <a href="/">Inicio</a>
+                <a href="/propiedades/">Propiedades</a>
+                <a href="/servicios/">Servicios</a>
+                <a href="/#contacto">Contacto</a>
+            </nav>
+            <p class="footer-note">Antonio Jara y Asociados · Bella Vista, Corrientes · 2026</p>
+        </div>
+    </footer>
+
+    <a href="{{WHATSAPP_LINK}}" class="float-wa" target="_blank" rel="noopener" title="Chatear por WhatsApp" {{WA_PENDING_ATTR}}>
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+    <button id="back-to-top" aria-label="Volver arriba"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <script src="/assets/js/script.js"></script>
+</body>
+</html>

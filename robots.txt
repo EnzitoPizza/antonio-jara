@@ -1,0 +1,24 @@
+# Antonio Jara y Asociados — sitio de demostración
+# Se permite el acceso a buscadores y agentes de IA.
+
+User-agent: *
+Allow: /
+Content-Signal: ai-train=no, search=yes, ai-input=yes
+
+# Bots de IA conocidos, permitidos explícitamente
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+Sitemap: https://antoniojarayasociados.pages.dev/sitemap.xml

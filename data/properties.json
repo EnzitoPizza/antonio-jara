@@ -1,0 +1,287 @@
+{
+  "whatsappNumber": "AJ_WHATSAPP_NUMBER",
+  "instagramUrl": "https://www.instagram.com/antoniojarayasociados/",
+  "properties": [
+    {
+      "id": "AJ-01",
+      "slug": "aj-01",
+      "title": "Lotes con financiación en Zona Norte",
+      "operacion": "venta",
+      "tipo": "terreno",
+      "tipoLabel": "Terreno",
+      "zona": "Zona Norte",
+      "coveredArea": null,
+      "landArea": 400,
+      "bedrooms": null,
+      "bathrooms": null,
+      "garages": null,
+      "extras": [
+        "Lotes de 10 x 40 m",
+        "Financiación en cuotas",
+        "Calles abiertas",
+        "Servicios de luz y agua en el loteo",
+        "Escritura al finalizar el plan"
+      ],
+      "price": {
+        "currency": "USD",
+        "amount": 14500,
+        "period": null
+      },
+      "priceLabel": "USD 14.500",
+      "shortDesc": "Lote de 400 m² con financiación propia, en un loteo planificado en Zona Norte.",
+      "fullDesc": "Lote de 400 m² dentro de un loteo planificado en Zona Norte de Bella Vista, con calles abiertas y servicios proyectados. Ideal para construir tu casa o invertir con financiación en cuotas. Consultá por lotes disponibles, anticipos y plan de pagos.",
+      "images": [
+        "/assets/properties/AJ-01/aerea.svg",
+        "/assets/properties/AJ-01/atardecer.svg",
+        "/assets/properties/AJ-01/plano.svg"
+      ],
+      "featured": true,
+      "landDimensions": "10 x 40 m"
+    },
+    {
+      "id": "AJ-02",
+      "slug": "aj-02",
+      "title": "Terreno en esquina cerca de la Costanera",
+      "operacion": "venta",
+      "tipo": "terreno",
+      "tipoLabel": "Terreno",
+      "zona": "Costanera",
+      "coveredArea": null,
+      "landArea": 600,
+      "bedrooms": null,
+      "bathrooms": null,
+      "garages": null,
+      "extras": [
+        "Esquina",
+        "Vista despejada",
+        "Cerca de la costa del Paraná",
+        "Apto para vivienda o emprendimiento"
+      ],
+      "price": {
+        "currency": "USD",
+        "amount": 38000,
+        "period": null
+      },
+      "priceLabel": "USD 38.000",
+      "shortDesc": "Terreno en esquina de 600 m² a pocas cuadras de la Costanera.",
+      "fullDesc": "Terreno en esquina de 600 m² en una de las zonas más buscadas de Bella Vista, a pocas cuadras de la Costanera. Su ubicación permite proyectar una vivienda de calidad o un emprendimiento turístico y comercial.",
+      "images": [
+        "/assets/properties/AJ-02/frente.svg",
+        "/assets/properties/AJ-02/atardecer.svg",
+        "/assets/properties/AJ-02/plano.svg"
+      ],
+      "featured": true,
+      "landDimensions": "20 x 30 m"
+    },
+    {
+      "id": "AJ-03",
+      "slug": "aj-03",
+      "title": "Casa de 3 dormitorios con pileta en el centro",
+      "operacion": "venta",
+      "tipo": "casa",
+      "tipoLabel": "Casa",
+      "zona": "Centro",
+      "coveredArea": 165,
+      "landArea": 380,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "garages": 2,
+      "extras": [
+        "Pileta",
+        "Quincho con parrilla",
+        "Cochera para 2 autos",
+        "Aire acondicionado",
+        "Patio arbolado"
+      ],
+      "price": {
+        "currency": "USD",
+        "amount": 128000,
+        "period": null
+      },
+      "priceLabel": "USD 128.000",
+      "shortDesc": "Casa de 165 m² con pileta y quincho, a pasos del centro de Bella Vista.",
+      "fullDesc": "Casa de 3 dormitorios en suite y baño completo, amplio living comedor integrado a la cocina, pileta, quincho con parrilla y cochera para dos autos. Excelente estado y ubicación céntrica, con todos los servicios.",
+      "images": [
+        "/assets/properties/AJ-03/fachada.svg",
+        "/assets/properties/AJ-03/atardecer.svg",
+        "/assets/properties/AJ-03/plano.svg"
+      ],
+      "featured": true
+    },
+    {
+      "id": "AJ-04",
+      "slug": "aj-04",
+      "title": "Departamento de 2 dormitorios con balcón",
+      "operacion": "alquiler",
+      "tipo": "departamento",
+      "tipoLabel": "Departamento",
+      "zona": "Centro",
+      "coveredArea": 68,
+      "landArea": null,
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "garages": null,
+      "extras": [
+        "Balcón",
+        "Cocina equipada",
+        "Aire acondicionado",
+        "Ascensor",
+        "Muy luminoso"
+      ],
+      "price": {
+        "currency": "ARS",
+        "amount": 420000,
+        "period": "mes"
+      },
+      "priceLabel": "ARS 420.000 / mes",
+      "shortDesc": "Departamento luminoso de 68 m² con balcón en pleno centro.",
+      "fullDesc": "Departamento de 2 dormitorios, living comedor con balcón y cocina equipada, en edificio céntrico con ascensor. Ideal para una pareja, familia pequeña o profesionales. Consultá condiciones de contrato y requisitos.",
+      "images": [
+        "/assets/properties/AJ-04/fachada.svg",
+        "/assets/properties/AJ-04/atardecer.svg",
+        "/assets/properties/AJ-04/plano.svg"
+      ],
+      "featured": true
+    },
+    {
+      "id": "AJ-05",
+      "slug": "aj-05",
+      "title": "Local comercial sobre avenida",
+      "operacion": "alquiler",
+      "tipo": "local",
+      "tipoLabel": "Local comercial",
+      "zona": "Centro",
+      "coveredArea": 120,
+      "landArea": null,
+      "bedrooms": null,
+      "bathrooms": 1,
+      "garages": null,
+      "extras": [
+        "Vidriera amplia",
+        "Baño y office",
+        "Alta circulación peatonal",
+        "Persiana metálica"
+      ],
+      "price": {
+        "currency": "ARS",
+        "amount": 650000,
+        "period": "mes"
+      },
+      "priceLabel": "ARS 650.000 / mes",
+      "shortDesc": "Local de 120 m² con vidriera sobre una avenida de alto tránsito.",
+      "fullDesc": "Local comercial de 120 m² con gran vidriera, baño y office, sobre una avenida con alta circulación vehicular y peatonal. Apto para comercio, servicios o consultorio.",
+      "images": [
+        "/assets/properties/AJ-05/fachada.svg",
+        "/assets/properties/AJ-05/atardecer.svg",
+        "/assets/properties/AJ-05/plano.svg"
+      ],
+      "featured": false
+    },
+    {
+      "id": "AJ-06",
+      "slug": "aj-06",
+      "title": "Casa quinta de 1 hectárea sobre Ruta 12",
+      "operacion": "venta",
+      "tipo": "casa",
+      "tipoLabel": "Casa",
+      "zona": "Ruta 12",
+      "coveredArea": 210,
+      "landArea": 10000,
+      "bedrooms": 4,
+      "bathrooms": 2,
+      "garages": 3,
+      "extras": [
+        "1 hectárea parquizada",
+        "Galería amplia",
+        "Monte frutal",
+        "Agua de pozo y red",
+        "Acceso por ruta pavimentada"
+      ],
+      "price": {
+        "currency": "USD",
+        "amount": 95000,
+        "period": null
+      },
+      "priceLabel": "USD 95.000",
+      "shortDesc": "Casa quinta de 210 m² sobre una hectárea con monte frutal, sobre Ruta 12.",
+      "fullDesc": "Casa quinta con 4 dormitorios, galería, cocina comedor y amplios espacios exteriores sobre una hectárea parquizada con monte frutal. Acceso directo sobre Ruta 12, a minutos de Bella Vista.",
+      "images": [
+        "/assets/properties/AJ-06/fachada.svg",
+        "/assets/properties/AJ-06/atardecer.svg",
+        "/assets/properties/AJ-06/plano.svg"
+      ],
+      "featured": true
+    },
+    {
+      "id": "AJ-07",
+      "slug": "aj-07",
+      "title": "Desarrollo residencial: lotes de 300 m²",
+      "operacion": "venta",
+      "tipo": "terreno",
+      "tipoLabel": "Terreno",
+      "zona": "Zona Norte",
+      "coveredArea": null,
+      "landArea": 300,
+      "bedrooms": null,
+      "bathrooms": null,
+      "garages": null,
+      "extras": [
+        "Lotes desde 300 m²",
+        "Diseño urbanístico planificado",
+        "Espacios verdes",
+        "Calles con cordón cuneta",
+        "Proyecto con gestión técnica"
+      ],
+      "price": {
+        "currency": null,
+        "amount": null,
+        "period": null
+      },
+      "priceLabel": "Consultar valor",
+      "shortDesc": "Lotes desde 300 m² en un desarrollo residencial planificado en Bella Vista.",
+      "fullDesc": "Desarrollo residencial con lotes desde 300 m², diseño urbanístico planificado, espacios verdes y calles con cordón cuneta. Una oportunidad de inversión respaldada por gestión técnica profesional. Consultá por disponibilidad y valores.",
+      "images": [
+        "/assets/properties/AJ-07/aerea.svg",
+        "/assets/properties/AJ-07/atardecer.svg",
+        "/assets/properties/AJ-07/plano.svg"
+      ],
+      "featured": true,
+      "landDimensions": "10 x 30 m"
+    },
+    {
+      "id": "AJ-08",
+      "slug": "aj-08",
+      "title": "Galpón de 400 m² sobre Ruta 12",
+      "operacion": "venta",
+      "tipo": "galpon",
+      "tipoLabel": "Galpón",
+      "zona": "Ruta 12",
+      "coveredArea": 400,
+      "landArea": 1200,
+      "bedrooms": null,
+      "bathrooms": 2,
+      "garages": null,
+      "extras": [
+        "Portón para camiones",
+        "Oficina",
+        "Baños y vestuario",
+        "Piso industrial",
+        "Predio cercado"
+      ],
+      "price": {
+        "currency": "USD",
+        "amount": 210000,
+        "period": null
+      },
+      "priceLabel": "USD 210.000",
+      "shortDesc": "Galpón de 400 m² con oficina y predio cercado de 1.200 m².",
+      "fullDesc": "Galpón de 400 m² con portones para camiones, oficina, baños con vestuario, piso industrial y predio cercado de 1.200 m². Ubicado sobre Ruta 12 para logística, acopio o producción.",
+      "images": [
+        "/assets/properties/AJ-08/fachada.svg",
+        "/assets/properties/AJ-08/atardecer.svg",
+        "/assets/properties/AJ-08/plano.svg"
+      ],
+      "featured": false
+    }
+  ]
+}
