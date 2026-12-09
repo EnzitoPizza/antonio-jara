@@ -50,7 +50,15 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     /* ============ Reveal on scroll ============ */
+    // Escalonado corto y no uniforme entre hermanos (ms)
+    const STAGGER = [0, 50, 90, 120, 150, 180];
     function setupRevealObserver(elements) {
+        const seen = new Map();
+        elements.forEach(el => {
+            const n = seen.get(el.parentElement) || 0;
+            seen.set(el.parentElement, n + 1);
+            el.style.setProperty('--d', (STAGGER[Math.min(n, STAGGER.length - 1)]) + 'ms');
+        });
         if (prefersReducedMotion || !('IntersectionObserver' in window)) {
             elements.forEach(el => el.classList.add('in-view'));
             return;
@@ -68,9 +76,19 @@ document.addEventListener('DOMContentLoaded', () => {
     window.SITE_setupReveal = setupRevealObserver;
 
     const staticReveal = document.querySelectorAll(
-        '.section-head, .search-box, .humanize, .service-card, .emotional h2, .property-detail, .final-cta h2'
+        '.section-head, .search-box, .service-card, .emotional h2, .property-detail, .final-cta h2, .trust-item, .cred-item, .credentials-inner > div:last-child'
     );
     staticReveal.forEach(el => el.classList.add('reveal'));
+    const clipEls = document.querySelectorAll('.credentials-photo');
+    clipEls.forEach(el => {
+        el.classList.add('reveal-clip');
+        // Se observa el contenedor: un elemento recortado por clip-path cuenta como no visible.
+        if (prefersReducedMotion || !('IntersectionObserver' in window)) { el.classList.add('in-view'); return; }
+        const io = new IntersectionObserver((entries) => {
+            if (entries[0].isIntersecting) { el.classList.add('in-view'); io.disconnect(); }
+        }, { threshold: 0.2 });
+        io.observe(el.parentElement);
+    });
     setupRevealObserver(staticReveal);
 
     /* ============ Nav activo según sección visible (home) ============ */
